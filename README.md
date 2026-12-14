@@ -10,7 +10,7 @@
 
 ## 🖼️ Dashboard Preview
 
-![TNMT Revenue Dashboard](images/TNMT_DASHBOARD.png)
+![TNMT Revenue Dashboard](TNMT_DASHBOARD.png)
 
 ---
 
@@ -133,11 +133,11 @@ Total Sales Team = DISTINCTCOUNT(Sales[Sales Team])
 
 ## 👤 About the Author
 
-**Your Name**
+**Nwobi Ayomide**
 Data Analyst | Power BI | DAX | SQL | Excel
 
-📧 your.email@example.com
-💼 [LinkedIn](https://www.linkedin.com/in/your-profile)
+📧 nwobi140@gmail.com
+💼 www.linkedin.com/in/ayomide-nwobi-analytics
 🌐 [Portfolio](https://your-portfolio-link.com)
 
 ---
